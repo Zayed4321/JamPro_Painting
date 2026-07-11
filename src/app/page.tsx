@@ -6,16 +6,18 @@ import Link from "next/link";
 import { Sparkles, Award, Building2 } from "lucide-react";
 
 export default function Home() {
-  const portfolioItems = [
+  const beforeAfterItems = [
+    { id: "ba1", src: "/work/beforeAfter1.jpeg", title: "Residential Makeover", desc: "Complete exterior stripping, GIB® stopping repair, and high-durability paint finish." },
+    { id: "ba2", src: "/work/beforeAfter2.jpeg", title: "Full Exterior Restoration", desc: "Detailed weatherboard preparation, sealing, and protective coating." },
+  ];
+
+  const galleryItems = [
     { id: 1, src: "/work/testimonial1.jpeg", title: "Modern Interior Coating", category: "Residential Painting" },
     { id: 2, src: "/work/testimonial2.jpeg", title: "Level 5 Skim Stopping", category: "Drywall Plastering" },
     { id: 3, src: "/work/testimonial3.jpeg", title: "Architectural Wall Finish", category: "Interior Design" },
     { id: 4, src: "/work/testimonial4.jpeg", title: "Light Commercial Office Repaint", category: "Commercial Project" },
     { id: 5, src: "/work/testimonial5.jpeg", title: "Heritage Villa Restoration", category: "Heritage Painting" },
     { id: 6, src: "/work/testimonial6.jpeg", title: "Premium Ceiling Stopping", category: "GIB® Stopping" },
-    { id: 7, src: "/work/testimonial7.jpeg", title: "Clean Modern Kitchen Finish", category: "Residential Painting" },
-    { id: 8, src: "/work/testimonial8.jpeg", title: "Exterior Cladding Paint", category: "Exterior Finishes" },
-    { id: 9, src: "/work/testimonial9.jpeg", title: "Professional Joint Tape Finish", category: "Plastering Work" },
   ];
 
   return (
@@ -195,28 +197,64 @@ export default function Home() {
               <p className="text-gray-500 text-base sm:text-lg">Take a look at some of our recent painting & plastering projects around Canterbury.</p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {portfolioItems.map((item) => (
-                <div 
-                  key={item.id} 
-                  className="group relative overflow-hidden rounded-2xl bg-white shadow-md border border-gray-100 flex flex-col h-[340px] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
-                >
-                  <div className="relative w-full h-full overflow-hidden bg-gray-50">
-                    <img
-                      src={item.src}
-                      alt={item.title}
-                      className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#032C55]/90 via-[#032C55]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6" />
-                  </div>
-                  <div className="p-5 flex flex-col justify-between bg-white relative z-10">
-                    <div>
-                      <span className="text-xs font-bold text-[#0662B9] uppercase tracking-wider">{item.category}</span>
-                      <h4 className="text-lg font-bold text-[#032C55] mt-1">{item.title}</h4>
+            {/* Highlighted Before & After Row */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-extrabold text-[#032C55] mb-6 tracking-tight border-l-4 border-[#0662B9] pl-3 uppercase">
+                Featured Before &amp; After Transformations
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {beforeAfterItems.map((item) => (
+                  <div 
+                    key={item.id}
+                    className="group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 flex flex-col transition-all duration-350 hover:shadow-2xl"
+                  >
+                    <div className="relative h-[320px] sm:h-[400px] overflow-hidden bg-gray-150">
+                      <img 
+                        src={item.src}
+                        alt={item.title}
+                        className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-103"
+                      />
+                      <div className="absolute top-4 left-4 bg-amber-500 text-[#032C55] text-xs font-extrabold px-3 py-1.5 rounded uppercase tracking-widest">
+                        Transformation
+                      </div>
+                    </div>
+                    <div className="p-6 space-y-2">
+                      <h4 className="text-xl font-extrabold text-[#032C55]">{item.title}</h4>
+                      <p className="text-gray-500 text-sm sm:text-base leading-relaxed">{item.desc}</p>
                     </div>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
+            </div>
+
+            {/* General Project Gallery */}
+            <div>
+              <h3 className="text-2xl font-extrabold text-[#032C55] mb-6 tracking-tight border-l-4 border-[#0662B9] pl-3 uppercase">
+                Project Gallery
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                {galleryItems.map((item) => (
+                  <div 
+                    key={item.id} 
+                    className="group relative overflow-hidden rounded-2xl bg-white shadow-md border border-gray-100 flex flex-col h-[340px] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+                  >
+                    <div className="relative w-full h-full overflow-hidden bg-gray-50">
+                      <img
+                        src={item.src}
+                        alt={item.title}
+                        className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#032C55]/90 via-[#032C55]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6" />
+                    </div>
+                    <div className="p-5 flex flex-col justify-between bg-white relative z-10">
+                      <div>
+                        <span className="text-xs font-bold text-[#0662B9] uppercase tracking-wider">{item.category}</span>
+                        <h4 className="text-lg font-bold text-[#032C55] mt-1 line-clamp-1">{item.title}</h4>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
