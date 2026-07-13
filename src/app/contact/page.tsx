@@ -29,7 +29,7 @@ export default function ContactPage() {
                 Contact Us.
               </h1>
               <p className="text-xl sm:text-2xl text-gray-200 leading-relaxed max-w-3xl">
-                Ready to transform your spaces? Send us a message, call, or email our Christchurch team.
+                Ready to transform your spaces? Send us a message, call, or email our Auckland team.
               </p>
             </div>
           </div>
@@ -98,7 +98,7 @@ export default function ContactPage() {
                   <div>
                     <h4 className="font-bold text-[#032C55] text-sm uppercase tracking-wider">Coverage</h4>
                     <p className="text-sm text-gray-600 font-bold mt-1">
-                      Christchurch & Canterbury
+                      Auckland
                     </p>
                   </div>
                 </div>
@@ -172,7 +172,7 @@ export default function ContactPage() {
         {/* Map Section */}
         <section className="w-full h-[450px] bg-gray-100 border-t border-gray-200">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d188046.22306716075!2d172.48208466657962!3d-43.51296614136287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d322f4863c5ed01%3A0x500ef8684799940!2sChristchurch!5e0!3m2!1sen!2snz!4v1700000000000!5m2!1sen!2snz" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d203875.83402772597!2d174.613306915228!3d-36.86269389508543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d47fb5a9e2f11%3A0x500ef6143a29917!2sAuckland!5e0!3m2!1sen!2snz!4v1700000000000!5m2!1sen!2snz" 
             width="100%" 
             height="100%" 
             style={{ border: 0 }} 

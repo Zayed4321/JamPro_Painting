@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jampropainting&plastering | Premium Painting & Plastering Services Canterbury",
-  description: "Professional residential & commercial painting, plastering, and decorating specialists in Christchurch & Canterbury. Call 021 0877 9900.",
+  title: "Jampropainting&plastering | Premium Painting & Plastering Services Auckland",
+  description: "Professional residential & commercial painting, plastering, and decorating specialists in Auckland. Call 021 0877 9900.",
 };
 
 export default function RootLayout({

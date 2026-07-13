@@ -36,7 +36,7 @@ export default function PaintingPage() {
                 Our Services
               </span>
               <h1 className="text-5xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-                Painting specialists Christchurch.
+                Painting specialists Auckland.
               </h1>
               <p className="text-xl sm:text-2xl text-gray-200 leading-relaxed max-w-3xl">
                 We are commercial and residential painting professionals. Our focus is always quality; not just in the workmanship, but also in the customer care, and long lasting design and materials.

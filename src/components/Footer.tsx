@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="lg:col-span-5">
             <h3 className="text-2xl md:text-3xl font-extrabold text-amber-400">Get a free estimate today.</h3>
             <p className="text-gray-300 text-base mt-3 max-w-md">
-              Professional painting & plastering services across Canterbury & New Zealand.
+              Professional painting & plastering services across Auckland & New Zealand.
             </p>
           </div>
           
@@ -90,7 +90,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-amber-400 mt-1 flex-shrink-0" />
-                <span className="font-semibold">Christchurch, Canterbury, New Zealand</span>
+                <span className="font-semibold">Auckland, New Zealand</span>
               </li>
             </ul>
           </div>

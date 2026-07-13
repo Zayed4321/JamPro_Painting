@@ -28,7 +28,7 @@ export default function AboutPage() {
                 About Jampro.
               </h1>
               <p className="text-xl sm:text-2xl text-gray-200 leading-relaxed max-w-3xl">
-                Known for quality workmanship, integrity, and reliable finishes across Christchurch and Canterbury.
+                Known for quality workmanship, integrity, and reliable finishes across Auckland.
               </p>
             </div>
           </div>

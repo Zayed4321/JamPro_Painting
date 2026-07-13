@@ -11,13 +11,11 @@ export default function Home() {
     { id: "ba2", src: "/work/beforeAfter2.jpeg", title: "Full Exterior Restoration", desc: "Detailed weatherboard preparation, sealing, and protective coating." },
   ];
 
+  // testimonial4, testimonial5, and testimonial6 removed as requested
   const galleryItems = [
     { id: 1, src: "/work/testimonial1.jpeg", title: "Modern Interior Coating", category: "Residential Painting" },
     { id: 2, src: "/work/testimonial2.jpeg", title: "Level 5 Skim Stopping", category: "Drywall Plastering" },
     { id: 3, src: "/work/testimonial3.jpeg", title: "Architectural Wall Finish", category: "Interior Design" },
-    { id: 4, src: "/work/testimonial4.jpeg", title: "Light Commercial Office Repaint", category: "Commercial Project" },
-    { id: 5, src: "/work/testimonial5.jpeg", title: "Heritage Villa Restoration", category: "Heritage Painting" },
-    { id: 6, src: "/work/testimonial6.jpeg", title: "Premium Ceiling Stopping", category: "GIB® Stopping" },
   ];
 
   return (
@@ -46,7 +44,7 @@ export default function Home() {
                 Quality. Enduring. Reliable.
               </h1>
               <p className="text-lg sm:text-xl lg:text-2xl text-gray-200 mb-8 sm:mb-10 max-w-2xl leading-relaxed font-medium">
-                Premium painting, plastering, and decorative finishes designed to stand the test of time. Serving Christchurch and the Canterbury region.
+                Premium painting, plastering, and decorative finishes designed to stand the test of time. Serving Auckland.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-5">
                 <Link
@@ -74,7 +72,7 @@ export default function Home() {
             </h2>
             <div className="w-20 sm:w-24 h-1.5 bg-[#0662B9] mx-auto mb-8 sm:mb-10" />
             <p className="text-base sm:text-xl lg:text-2xl text-gray-600 leading-relaxed font-light">
-              <strong>Jampropainting&amp;plastering</strong> is known for quality workmanship that stands the test of time and reliability in delivering a clean finish to residential and commercial buildings throughout Christchurch and Canterbury. We take pride in our attention to detail, professional service, and exceptional customer satisfaction.
+              <strong>Jampropainting&amp;plastering</strong> is known for quality workmanship that stands the test of time and reliability in delivering a clean finish to residential and commercial buildings throughout Auckland. We take pride in our attention to detail, professional service, and exceptional customer satisfaction.
             </p>
           </div>
         </section>
@@ -194,7 +192,7 @@ export default function Home() {
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl sm:text-5xl font-extrabold text-[#032C55] tracking-tight">Our Work</h2>
               <div className="w-16 h-1 bg-[#0662B9] mx-auto mt-4 mb-6" />
-              <p className="text-gray-500 text-base sm:text-lg">Take a look at some of our recent painting & plastering projects around Canterbury.</p>
+              <p className="text-gray-500 text-base sm:text-lg">Take a look at some of our recent painting & plastering projects around Auckland.</p>
             </div>
 
             {/* Highlighted Before & After Row */}
