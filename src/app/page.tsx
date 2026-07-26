@@ -11,11 +11,14 @@ export default function Home() {
     { id: "ba2", src: "/work/beforeAfter2.jpeg", title: "Full Exterior Restoration", desc: "Detailed weatherboard preparation, sealing, and protective coating." },
   ];
 
-  // testimonial4, testimonial5, and testimonial6 removed as requested
   const galleryItems = [
     { id: 1, src: "/work/testimonial1.jpeg", title: "Modern Interior Coating", category: "Residential Painting" },
     { id: 2, src: "/work/testimonial2.jpeg", title: "Level 5 Skim Stopping", category: "Drywall Plastering" },
     { id: 3, src: "/work/testimonial3.jpeg", title: "Architectural Wall Finish", category: "Interior Design" },
+    { id: "pn1", src: "/work/painting_new1.jpeg", title: "High-End Residential Wall Finish", category: "Interior Painting" },
+    { id: "pn2", src: "/work/painting_new2.jpeg", title: "Modern Commercial Office Fit-out", category: "Commercial Project" },
+    { id: "pn3", src: "/work/painting_new3.jpeg", title: "Precision Drywall Stopping", category: "Plastering Work" },
+    { id: "pn4", src: "/work/painting_new4.jpeg", title: "Exterior Weatherboard Coat", category: "Exterior Painting" },
   ];
 
   return (
