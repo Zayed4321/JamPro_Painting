@@ -11,14 +11,16 @@ export default function Home() {
     { id: "ba2", src: "/work/beforeAfter2.jpeg", title: "Full Exterior Restoration", desc: "Detailed weatherboard preparation, sealing, and protective coating." },
   ];
 
+  // Architectural Wall Finish (testimonial3.jpeg) removed
+  // testimonial4, 5, 6 also remain removed.
+  // Mapped only the remaining project images
   const galleryItems = [
-    { id: 1, src: "/work/testimonial1.jpeg", title: "Modern Interior Coating", category: "Residential Painting" },
-    { id: 2, src: "/work/testimonial2.jpeg", title: "Level 5 Skim Stopping", category: "Drywall Plastering" },
-    { id: 3, src: "/work/testimonial3.jpeg", title: "Architectural Wall Finish", category: "Interior Design" },
-    { id: "pn1", src: "/work/painting_new1.jpeg", title: "High-End Residential Wall Finish", category: "Interior Painting" },
-    { id: "pn2", src: "/work/painting_new2.jpeg", title: "Modern Commercial Office Fit-out", category: "Commercial Project" },
-    { id: "pn3", src: "/work/painting_new3.jpeg", title: "Precision Drywall Stopping", category: "Plastering Work" },
-    { id: "pn4", src: "/work/painting_new4.jpeg", title: "Exterior Weatherboard Coat", category: "Exterior Painting" },
+    { id: 1, src: "/work/testimonial1.jpeg" },
+    { id: 2, src: "/work/testimonial2.jpeg" },
+    { id: "pn1", src: "/work/painting_new1.jpeg" },
+    { id: "pn2", src: "/work/painting_new2.jpeg" },
+    { id: "pn3", src: "/work/painting_new3.jpeg" },
+    { id: "pn4", src: "/work/painting_new4.jpeg" },
   ];
 
   return (
@@ -228,7 +230,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* General Project Gallery */}
+            {/* General Project Gallery (No names or descriptions, just images) */}
             <div>
               <h3 className="text-2xl font-extrabold text-[#032C55] mb-6 tracking-tight border-l-4 border-[#0662B9] pl-3 uppercase">
                 Project Gallery
@@ -237,21 +239,14 @@ export default function Home() {
                 {galleryItems.map((item) => (
                   <div 
                     key={item.id} 
-                    className="group relative overflow-hidden rounded-2xl bg-white shadow-md border border-gray-100 flex flex-col h-[340px] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+                    className="group relative overflow-hidden rounded-2xl bg-white shadow-md border border-gray-100 flex flex-col h-[280px] sm:h-[320px] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
                   >
                     <div className="relative w-full h-full overflow-hidden bg-gray-50">
                       <img
                         src={item.src}
-                        alt={item.title}
+                        alt="Project Gallery Image"
                         className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#032C55]/90 via-[#032C55]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6" />
-                    </div>
-                    <div className="p-5 flex flex-col justify-between bg-white relative z-10">
-                      <div>
-                        <span className="text-xs font-bold text-[#0662B9] uppercase tracking-wider">{item.category}</span>
-                        <h4 className="text-lg font-bold text-[#032C55] mt-1 line-clamp-1">{item.title}</h4>
-                      </div>
                     </div>
                   </div>
                 ))}
