@@ -182,7 +182,7 @@ export default function Home() {
               </div>
               <div className="lg:order-1 relative h-[280px] sm:h-[450px] rounded-2xl overflow-hidden shadow-xl border border-gray-100">
                 <img
-                  src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                  src="/work/plaster.jpeg"
                   alt="Plastering and renovation details"
                   className="object-cover w-full h-full hover:scale-105 transition-transform duration-500"
                 />
